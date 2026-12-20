@@ -1,0 +1,23 @@
+{
+  "duration": 30.13,
+  "cues": [
+    {
+      "start": 0.6,
+      "end": 8.32,
+      "speaker": "Narrator",
+      "text": "Three hundred years ago, Saint Orison nailed the Sun to the sky... and Cinderhollow froze beneath a crown of eclipse."
+    },
+    {
+      "start": 8.57,
+      "end": 20.51,
+      "speaker": "Narrator",
+      "text": "Thirty-one lamplighters climbed the hill before you. None returned. Now you awaken \u2014 the thirty-second \u2014 carrying a borrowed ember and a fragile flame."
+    },
+    {
+      "start": 20.76,
+      "end": 29.13,
+      "speaker": "Narrator",
+      "text": "Climb the cathedral city. Relight the Great Lamps... or shatter the glass, and give the world back its dusk."
+    }
+  ]
+}

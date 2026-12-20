@@ -1,0 +1,614 @@
+{
+  "version": 2,
+  "count": 76,
+  "clips": {
+    "cine_01": {
+      "id": "cine_01",
+      "speaker": "Narrator",
+      "text": "Three hundred years ago, a saint who could not bear the dusk nailed the Sun to the top of the sky.",
+      "file": "assets/audio/vo/cine_01.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 5.93
+    },
+    "cine_02": {
+      "id": "cine_02",
+      "speaker": "Narrator",
+      "text": "He used five Great Lamps for nails, and he called it mercy.",
+      "file": "assets/audio/vo/cine_02.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 4.51
+    },
+    "cine_03": {
+      "id": "cine_03",
+      "speaker": "Narrator",
+      "text": "Under his endless noon, nothing could die. And nothing could rest.",
+      "file": "assets/audio/vo/cine_03.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 5.76
+    },
+    "cine_04": {
+      "id": "cine_04",
+      "speaker": "Narrator",
+      "text": "So the Sun did the only kind thing left to her. She closed her eye.",
+      "file": "assets/audio/vo/cine_04.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 5.81
+    },
+    "cine_05": {
+      "id": "cine_05",
+      "speaker": "Narrator",
+      "text": "Ever since, the Order of the Wick has sent lamplighters up the hill, to relight the Great Lamps and bring the sun back.",
+      "file": "assets/audio/vo/cine_05.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 7.22
+    },
+    "cine_06": {
+      "id": "cine_06",
+      "speaker": "Narrator",
+      "text": "Thirty-one have gone. None came down.",
+      "file": "assets/audio/vo/cine_06.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 4.25
+    },
+    "cine_07": {
+      "id": "cine_07",
+      "speaker": "Narrator",
+      "text": "You are the thirty-second.",
+      "file": "assets/audio/vo/cine_07.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 2.42
+    },
+    "cine_08": {
+      "id": "cine_08",
+      "speaker": "Narrator",
+      "text": "In the Wick-House, old Mother Tallow gives you the last flame that still remembers being sunlight.",
+      "file": "assets/audio/vo/cine_08.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 6.1
+    },
+    "cine_09": {
+      "id": "cine_09",
+      "speaker": "Narrator",
+      "text": "Climb, lamplighter. And listen.",
+      "file": "assets/audio/vo/cine_09.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 3.96
+    },
+    "mt_greet_1": {
+      "id": "mt_greet_1",
+      "speaker": "Mother Tallow",
+      "text": "There you are, thirty-second. Come closer to the fire. Your hands are already cold.",
+      "file": "assets/audio/vo/mt_greet_1.mp3",
+      "voice": "en-GB-LibbyNeural",
+      "duration": 8.3
+    },
+    "mt_greet_2": {
+      "id": "mt_greet_2",
+      "speaker": "Mother Tallow",
+      "text": "This is the last flame that remembers being sunlight. Keep it in the lantern. Keep it close.",
+      "file": "assets/audio/vo/mt_greet_2.mp3",
+      "voice": "en-GB-LibbyNeural",
+      "duration": 8.52
+    },
+    "mt_greet_3": {
+      "id": "mt_greet_3",
+      "speaker": "Mother Tallow",
+      "text": "The hill is full of the ones who went before you. If you hear something in the walls, stand still and listen.",
+      "file": "assets/audio/vo/mt_greet_3.mp3",
+      "voice": "en-GB-LibbyNeural",
+      "duration": 8.33
+    },
+    "mt_return": {
+      "id": "mt_return",
+      "speaker": "Mother Tallow",
+      "text": "Back already? Rest, child. The stair will still be there in the morning. If morning ever comes.",
+      "file": "assets/audio/vo/mt_return.mp3",
+      "voice": "en-GB-LibbyNeural",
+      "duration": 10.13
+    },
+    "mt_memorial": {
+      "id": "mt_memorial",
+      "speaker": "Mother Tallow",
+      "text": "Thirty-one names. I lit a candle for each of them. I still remember every face.",
+      "file": "assets/audio/vo/mt_memorial.mp3",
+      "voice": "en-GB-LibbyNeural",
+      "duration": 8.16
+    },
+    "mt_shrine": {
+      "id": "mt_shrine",
+      "speaker": "Mother Tallow",
+      "text": "Kneel a moment. The Wick remembers those who rest.",
+      "file": "assets/audio/vo/mt_shrine.mp3",
+      "voice": "en-GB-LibbyNeural",
+      "duration": 5.18
+    },
+    "mote_wake": {
+      "id": "mote_wake",
+      "speaker": "Mote",
+      "text": "Is that me? Oh! I think that's me. Hello, lamplighter.",
+      "file": "assets/audio/vo/mote_wake.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 7.03
+    },
+    "mote_secret": {
+      "id": "mote_secret",
+      "speaker": "Mote",
+      "text": "Shh. Do you hear that? The wall is breathing. Stand still and listen.",
+      "file": "assets/audio/vo/mote_secret.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 7.75
+    },
+    "mote_dash": {
+      "id": "mote_dash",
+      "speaker": "Mote",
+      "text": "Embers! Old ones. They remember how to run.",
+      "file": "assets/audio/vo/mote_dash.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 5.74
+    },
+    "mote_dash_gate": {
+      "id": "mote_dash_gate",
+      "speaker": "Mote",
+      "text": "That gap is too wide to jump. But with the embers... maybe we could dash across.",
+      "file": "assets/audio/vo/mote_dash_gate.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 6.98
+    },
+    "mote_save": {
+      "id": "mote_save",
+      "speaker": "Mote",
+      "text": "A Wick-Room. Warm. Stay a while. I'll keep watch.",
+      "file": "assets/audio/vo/mote_save.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 6.84
+    },
+    "mote_boss_react": {
+      "id": "mote_boss_react",
+      "speaker": "Mote",
+      "text": "It's screaming. Can't you hear it? The lamp is screaming.",
+      "file": "assets/audio/vo/mote_boss_react.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 5.88
+    },
+    "mote_radiance": {
+      "id": "mote_radiance",
+      "speaker": "Mote",
+      "text": "You're brighter now. It... it stings a little. But it's all right. I'm all right.",
+      "file": "assets/audio/vo/mote_radiance.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 8.02
+    },
+    "lore_1": {
+      "id": "lore_1",
+      "speaker": "Lore",
+      "text": "First Ward, year two of the Eclipse. The lamplighters walked here in a line, each carrying the flame of the one before.",
+      "file": "assets/audio/vo/lore_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 8.78
+    },
+    "lore_2": {
+      "id": "lore_2",
+      "speaker": "Lore",
+      "text": "We snuffed our lamps at dusk, once. Now there is no dusk. Only the shut eye, watching.",
+      "file": "assets/audio/vo/lore_2.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 8.62
+    },
+    "lore_3": {
+      "id": "lore_3",
+      "speaker": "Lore",
+      "text": "If you find this, turn back. The lamps do not want to be lit. They want to be let go.",
+      "file": "assets/audio/vo/lore_3.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 8.06
+    },
+    "lore_4": {
+      "id": "lore_4",
+      "speaker": "Lore",
+      "text": "Thirty-first. Wren. She sang on the way up. I heard her stop.",
+      "file": "assets/audio/vo/lore_4.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 7.61
+    },
+    "boss_intro_1": {
+      "id": "boss_intro_1",
+      "speaker": "The Cinder Warden",
+      "text": "Another wick. Another fool with a borrowed flame.",
+      "file": "assets/audio/vo/boss_intro_1.mp3",
+      "voice": "en-US-ChristopherNeural",
+      "duration": 5.26
+    },
+    "boss_intro_2": {
+      "id": "boss_intro_2",
+      "speaker": "The Cinder Warden",
+      "text": "I was the fourth to climb. I stayed to keep the lamp dark. Go home, thirty-second.",
+      "file": "assets/audio/vo/boss_intro_2.mp3",
+      "voice": "en-US-ChristopherNeural",
+      "duration": 8.98
+    },
+    "boss_phase": {
+      "id": "boss_phase",
+      "speaker": "The Cinder Warden",
+      "text": "You will not listen. Then burn. Burn as we all burned.",
+      "file": "assets/audio/vo/boss_phase.mp3",
+      "voice": "en-US-ChristopherNeural",
+      "duration": 6.89
+    },
+    "boss_death": {
+      "id": "boss_death",
+      "speaker": "The Cinder Warden",
+      "text": "When it screams... remember... I tried to warn you.",
+      "file": "assets/audio/vo/boss_death.mp3",
+      "voice": "en-US-ChristopherNeural",
+      "duration": 5.62
+    },
+    "lamp_lit": {
+      "id": "lamp_lit",
+      "speaker": "Narrator",
+      "text": "The First Great Lamp catches. Somewhere far above, something screams, too high for anything but candles to hear.",
+      "file": "assets/audio/vo/lamp_lit.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 8.78
+    },
+    "end_slice": {
+      "id": "end_slice",
+      "speaker": "Mote",
+      "text": "One lamp lit. Four to go. ...Do we have to?",
+      "file": "assets/audio/vo/end_slice.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 5.4
+    },
+    "ilse_intro_1": {
+      "id": "ilse_intro_1",
+      "speaker": "Sister Ilse",
+      "text": "Another wick climbs into the Choir. Look at the glass, child \u2014 the eclipse bends the wrong way.",
+      "file": "assets/audio/vo/ilse_intro_1.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "duration": 8.02
+    },
+    "ilse_intro_2": {
+      "id": "ilse_intro_2",
+      "speaker": "Sister Ilse",
+      "text": "If you relight the second lamp, the choir will scream again. I will shatter your lantern first.",
+      "file": "assets/audio/vo/ilse_intro_2.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "duration": 7.56
+    },
+    "ilse_phase": {
+      "id": "ilse_phase",
+      "speaker": "Sister Ilse",
+      "text": "Hear the organ pipes! Every note is a nail!",
+      "file": "assets/audio/vo/ilse_phase.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "duration": 4.8
+    },
+    "ilse_death": {
+      "id": "ilse_death",
+      "speaker": "Sister Ilse",
+      "text": "Too bright... forgive me, little spark...",
+      "file": "assets/audio/vo/ilse_death.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "duration": 3.94
+    },
+    "sexton_intro_1": {
+      "id": "sexton_intro_1",
+      "speaker": "The Iron Sexton",
+      "text": "Forty years I have tolled this belfry to warn you away. Turn back, thirty-second!",
+      "file": "assets/audio/vo/sexton_intro_1.mp3",
+      "voice": "en-AU-WilliamNeural",
+      "duration": 6.41
+    },
+    "sexton_phase": {
+      "id": "sexton_phase",
+      "speaker": "The Iron Sexton",
+      "text": "Let the great bronze fall upon us both!",
+      "file": "assets/audio/vo/sexton_phase.mp3",
+      "voice": "en-AU-WilliamNeural",
+      "duration": 3.0
+    },
+    "sexton_death": {
+      "id": "sexton_death",
+      "speaker": "The Iron Sexton",
+      "text": "The ropes are cut... climb then, into the roses.",
+      "file": "assets/audio/vo/sexton_death.mp3",
+      "voice": "en-AU-WilliamNeural",
+      "duration": 4.03
+    },
+    "wren_intro_1": {
+      "id": "wren_intro_1",
+      "speaker": "Wren, the Thirty-First",
+      "text": "Wait \u2014 put the lantern down! Look at the roses. They kept the ledger of every lamp we lit.",
+      "file": "assets/audio/vo/wren_intro_1.mp3",
+      "voice": "en-US-AriaNeural",
+      "duration": 7.85
+    },
+    "wren_intro_2": {
+      "id": "wren_intro_2",
+      "speaker": "Wren, the Thirty-First",
+      "text": "Every time you brighten, Mote burns. I will not let you finish what I started!",
+      "file": "assets/audio/vo/wren_intro_2.mp3",
+      "voice": "en-US-AriaNeural",
+      "duration": 6.14
+    },
+    "wren_phase": {
+      "id": "wren_phase",
+      "speaker": "Wren, the Thirty-First",
+      "text": "No more nails! No more endless noon!",
+      "file": "assets/audio/vo/wren_phase.mp3",
+      "voice": "en-US-AriaNeural",
+      "duration": 4.32
+    },
+    "wren_death": {
+      "id": "wren_death",
+      "speaker": "Wren, the Thirty-First",
+      "text": "Listen to the Horologist... promise me you will look behind the glass...",
+      "file": "assets/audio/vo/wren_death.mp3",
+      "voice": "en-US-AriaNeural",
+      "duration": 4.78
+    },
+    "horo_intro_1": {
+      "id": "horo_intro_1",
+      "speaker": "The Horologist",
+      "text": "Every clock in Cinderhollow stopped at the same second. Do you know why?",
+      "file": "assets/audio/vo/horo_intro_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 5.74
+    },
+    "horo_intro_2": {
+      "id": "horo_intro_2",
+      "speaker": "The Horologist",
+      "text": "The Sun did not fall, thirty-second. Saint Orison nailed her to noon. Show me if your shadow can bear the truth!",
+      "file": "assets/audio/vo/horo_intro_2.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 9.1
+    },
+    "horo_phase": {
+      "id": "horo_phase",
+      "speaker": "The Horologist",
+      "text": "Reverse the gears! Wind the pendulum!",
+      "file": "assets/audio/vo/horo_phase.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 4.18
+    },
+    "horo_death": {
+      "id": "horo_death",
+      "speaker": "The Horologist",
+      "text": "Go up to the Crown. Tell Orison his shadow has come home.",
+      "file": "assets/audio/vo/horo_death.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 5.09
+    },
+    "orison_intro_1": {
+      "id": "orison_intro_1",
+      "speaker": "Saint Orison",
+      "text": "My own shadow... thirty-two times I have watched you climb the hill carrying my mercy.",
+      "file": "assets/audio/vo/orison_intro_1.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 6.0
+    },
+    "orison_intro_2": {
+      "id": "orison_intro_2",
+      "speaker": "Saint Orison",
+      "text": "Light the Crown Lamp and the Long Noon endures forever. Or strike me down and step into the glass.",
+      "file": "assets/audio/vo/orison_intro_2.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 7.92
+    },
+    "orison_phase": {
+      "id": "orison_phase",
+      "speaker": "Saint Orison",
+      "text": "Look upon the eclipse! Feel the weight of a sky that never sets!",
+      "file": "assets/audio/vo/orison_phase.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 5.93
+    },
+    "orison_death": {
+      "id": "orison_death",
+      "speaker": "Saint Orison",
+      "text": "Only something with no light of its own can pull the nails... Step into the Eclipse Mirror, Veyl. Undo me backwards.",
+      "file": "assets/audio/vo/orison_death.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 10.06
+    },
+    "w2_horo_intro": {
+      "id": "w2_horo_intro",
+      "speaker": "Unwound Horologist",
+      "text": "Inside the glass, every second runs backward. Pull the fourth nail if you dare!",
+      "file": "assets/audio/vo/w2_horo_intro.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 6.29
+    },
+    "w2_horo_phase": {
+      "id": "w2_horo_phase",
+      "speaker": "Unwound Horologist",
+      "text": "The hands spin free!",
+      "file": "assets/audio/vo/w2_horo_phase.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 2.4
+    },
+    "w2_horo_death": {
+      "id": "w2_horo_death",
+      "speaker": "Unwound Horologist",
+      "text": "One nail drawn. The sky trembles...",
+      "file": "assets/audio/vo/w2_horo_death.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 4.2
+    },
+    "w2_wren_intro": {
+      "id": "w2_wren_intro",
+      "speaker": "Wren of the Bleached Rose",
+      "text": "You actually stepped through! Then test your shadow against mine, thirty-second!",
+      "file": "assets/audio/vo/w2_wren_intro.mp3",
+      "voice": "en-US-AriaNeural",
+      "duration": 6.36
+    },
+    "w2_wren_phase": {
+      "id": "w2_wren_phase",
+      "speaker": "Wren of the Bleached Rose",
+      "text": "Blinding noon \u2014 let the petals burn!",
+      "file": "assets/audio/vo/w2_wren_phase.mp3",
+      "voice": "en-US-AriaNeural",
+      "duration": 3.1
+    },
+    "w2_wren_death": {
+      "id": "w2_wren_death",
+      "speaker": "Wren of the Bleached Rose",
+      "text": "Thank you... the garden remembers night again.",
+      "file": "assets/audio/vo/w2_wren_death.mp3",
+      "voice": "en-US-AriaNeural",
+      "duration": 3.43
+    },
+    "w2_ilse_intro": {
+      "id": "w2_ilse_intro",
+      "speaker": "Ilse of the Blinding Choir",
+      "text": "All the glass is white with noon! Tear out the second nail and let the twilight sing!",
+      "file": "assets/audio/vo/w2_ilse_intro.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "duration": 6.89
+    },
+    "w2_ilse_phase": {
+      "id": "w2_ilse_phase",
+      "speaker": "Ilse of the Blinding Choir",
+      "text": "Shatter the choir!",
+      "file": "assets/audio/vo/w2_ilse_phase.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "duration": 2.21
+    },
+    "w2_ilse_death": {
+      "id": "w2_ilse_death",
+      "speaker": "Ilse of the Blinding Choir",
+      "text": "At last... the First House waits at the foot of the hill.",
+      "file": "assets/audio/vo/w2_ilse_death.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "duration": 4.3
+    },
+    "w2_orison_intro_1": {
+      "id": "w2_orison_intro_1",
+      "speaker": "Orison, First Flame",
+      "text": "Here is where I struck the first match, three hundred years ago, afraid of the dark.",
+      "file": "assets/audio/vo/w2_orison_intro_1.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 6.31
+    },
+    "w2_orison_intro_2": {
+      "id": "w2_orison_intro_2",
+      "speaker": "Orison, First Flame",
+      "text": "Pull the final nail from my hands, Veyl. Give the Sun back her evening.",
+      "file": "assets/audio/vo/w2_orison_intro_2.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 6.72
+    },
+    "w2_orison_phase": {
+      "id": "w2_orison_phase",
+      "speaker": "Orison, First Flame",
+      "text": "Burn away the endless noon!",
+      "file": "assets/audio/vo/w2_orison_phase.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 2.86
+    },
+    "w2_orison_death": {
+      "id": "w2_orison_death",
+      "speaker": "Orison, First Flame",
+      "text": "Ah... look at the horizon. Dusk... is softer than I remembered.",
+      "file": "assets/audio/vo/w2_orison_death.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 6.22
+    },
+    "lore_choir_1": {
+      "id": "lore_choir_1",
+      "speaker": "Choir Tablet",
+      "text": "\u201cWhen the second Great Lamp was driven, the cathedral glass froze mid-shatter, throwing shadows toward the sky.\u201d",
+      "file": "assets/audio/vo/lore_choir_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 7.32
+    },
+    "lore_belfry_1": {
+      "id": "lore_belfry_1",
+      "speaker": "Belfry Ledger",
+      "text": "\u201cBrannoch and the Iron Sexton swore an oath: ring the bells until no more lamplighters climb.\u201d",
+      "file": "assets/audio/vo/lore_belfry_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 6.38
+    },
+    "lore_gardens_1": {
+      "id": "lore_gardens_1",
+      "speaker": "Rose Ledger",
+      "text": "\u201cEntry XXXI \u2014 Wren. The roses drink the wax and remember: we are not priests. We are Orison\u2019s discarded shadows.\u201d",
+      "file": "assets/audio/vo/lore_gardens_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 10.9
+    },
+    "lore_reliquary_1": {
+      "id": "lore_reliquary_1",
+      "speaker": "Horologist\u2019s Note",
+      "text": "\u201cFive Great Lamps. Five nails pinning the Sun to zenith. To undo a work of light, walk the hill backwards inside the glass.\u201d",
+      "file": "assets/audio/vo/lore_reliquary_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 9.98
+    },
+    "lore_crown_1": {
+      "id": "lore_crown_1",
+      "speaker": "Crown Inscription",
+      "text": "\u201cTwo paths rest upon the summit: kindle the Crown Lamp for the Endless Noon, or enter the Eclipse Mirror to unnail the sky.\u201d",
+      "file": "assets/audio/vo/lore_crown_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 8.04
+    },
+    "lore_w2_1": {
+      "id": "lore_w2_1",
+      "speaker": "Noon Obelisk",
+      "text": "\u201cInside the glass, everything is mirrored. Pull the four Nails from summit to hearth, and the Sun may finally close her eye in peace.\u201d",
+      "file": "assets/audio/vo/lore_w2_1.mp3",
+      "voice": "en-GB-ThomasNeural",
+      "duration": 9.48
+    },
+    "mote_w2_enter": {
+      "id": "mote_w2_enter",
+      "speaker": "Mote",
+      "text": "Veyl... everything is reversed! And the light doesn\u2019t hurt anymore. Pull the nails \u2014 let\u2019s go all the way back to the First House.",
+      "file": "assets/audio/vo/mote_w2_enter.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 10.32
+    },
+    "intro_part1": {
+      "id": "intro_part1",
+      "speaker": "Narrator",
+      "text": "Three hundred years ago, Saint Orison nailed the Sun to the sky... and Cinderhollow froze beneath a crown of eclipse.",
+      "file": "assets/audio/vo/intro_part1.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 7.42
+    },
+    "intro_part2": {
+      "id": "intro_part2",
+      "speaker": "Narrator",
+      "text": "Thirty-one lamplighters climbed the hill before you. None returned. Now you awaken \u2014 the thirty-second \u2014 carrying a borrowed ember and a fragile flame.",
+      "file": "assets/audio/vo/intro_part2.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 11.64
+    },
+    "intro_part3": {
+      "id": "intro_part3",
+      "speaker": "Narrator",
+      "text": "Climb the cathedral city. Relight the Great Lamps... or shatter the glass, and give the world back its dusk.",
+      "file": "assets/audio/vo/intro_part3.mp3",
+      "voice": "en-GB-RyanNeural",
+      "duration": 7.87
+    },
+    "relic_claim": {
+      "id": "relic_claim",
+      "speaker": "Mote",
+      "text": "Whoa! Feel that warmth? That relic just woke something inside your lantern!",
+      "file": "assets/audio/vo/relic_claim.mp3",
+      "voice": "en-US-AnaNeural",
+      "duration": 7.22
+    },
+    "wick_welcome": {
+      "id": "wick_welcome",
+      "speaker": "Mother Tallow",
+      "text": "Awake at last, thirty-second. Come speak with me when you are ready \u2014 the east door leads into the Lantern Wards.",
+      "file": "assets/audio/vo/wick_welcome.mp3",
+      "voice": "en-GB-LibbyNeural",
+      "duration": 9.02
+    }
+  }
+}
